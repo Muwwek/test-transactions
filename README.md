@@ -1,6 +1,6 @@
-# Test Transactions Project
+# Test Transactions 
 
-This project consists of a React/Next.js frontend and a Node.js/Express backend, configured to run concurrently.
+This test consists of a React/Next.js frontend and a Node.js/Express backend, configured to run concurrently.
 
 ## Prerequisites
 
